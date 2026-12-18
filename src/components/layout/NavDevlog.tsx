@@ -39,6 +39,7 @@ export default function NavDevlog({ pageChanged }: Props) {
         { pageType: 'devlog', pageId: 'devlog011', displayText: "Devlog 11: Wayland Pointers" },
         { pageType: 'devlog', pageId: 'devlog012', displayText: "Devlog 12: Third-Party App" },
         { pageType: 'devlog', pageId: 'devlog013', displayText: "Devlog 13: Tiling Manager" },
+        { pageType: 'devlog', pageId: 'devlog014', displayText: "Devlog 14: Wayland Compositor" },
     ])}
   </>);
 }
