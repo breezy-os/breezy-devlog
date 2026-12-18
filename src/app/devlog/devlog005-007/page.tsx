@@ -103,7 +103,7 @@ xbps-install -Su vim
             <CodeBlock lang="bash" code={`
 # Create your user, and add them to the "wheel" group.
 #   (Replace "ben" w/ your desired username ofc.)
-useradd -m -s /bin/bash 
+useradd -m -s /bin/bash ben
 passwd ben
 usermod -aG wheel ben
 
@@ -122,6 +122,19 @@ j0xx
 <Esc>
 :q!
 <Enter>
+            `.trim()} />
+          </div>
+        </li>
+
+        <li>
+          <div className="article-flex">
+            <p>At this point, you should exit out of your root-user ssh session, and re-log in as your new user.</p>
+            <CodeBlock lang="bash" code={`
+# Quit the root-user ssh session.
+exit
+
+# Then log in as the new user: ssh username@ip-address
+ssh ben@10.0.0.120
             `.trim()} />
           </div>
         </li>
